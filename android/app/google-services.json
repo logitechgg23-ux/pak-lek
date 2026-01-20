@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504803333852",
+    "project_id": "cerita-app-e4313",
+    "storage_bucket": "cerita-app-e4313.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504803333852:android:5124ebae7ada40ce71c619",
+        "android_client_info": {
+          "package_name": "com.example.pusline"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmiMO_soEEUK_AQGXc7U_HJbCyItXNvjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
